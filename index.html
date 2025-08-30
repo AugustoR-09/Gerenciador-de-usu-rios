@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Gerenciador de Usuários</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<main id="main">
+			<section class="manager-interface">
+				<div class="container">
+					<h1>Gerenciador de Usuários</h1>
+					<div class="entries">
+						<label for="inputName">Nome do usuário:</label>
+						<input type="text" id="inputName" name="inputName" />
+						<p id="errorMessage-name"></p>
+					</div>
+					<div class="buttons">
+						<button id="add-user">Adicionar usuário</button>
+						<button id="remove-user">Deletar usuário</button>
+						<button id="update-user">Atualizar usuário</button>
+					</div>
+				</div>
+			</section>
+			<section class="users-interface">
+				<h2>Tabela de Usuários</h2>
+				<ul class="indicators">
+					<li>Name:</li>
+					<li>Id:</li>
+					<li>Phone:</li>
+					<li>Email:</li>
+				</ul>
+				<div id="users"></div>
+			</section>
+		</main>
+	</body>
+
+	<script type="module" src="script.js"></script>
+</html>

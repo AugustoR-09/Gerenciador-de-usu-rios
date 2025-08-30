@@ -1,0 +1,282 @@
+html {
+	font-size: 16px;
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+	color: #020202;
+	line-height: 1.6;
+}
+
+main .manager-interface {
+	height: min(70rem, 90vh);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-image: url(5559852.jpg);
+}
+
+.manager-interface .container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.2rem;
+	padding: 2.4rem;
+	border: 0.5px solid black;
+	border-radius: 1rem;
+	background: #fff;
+	text-align: center;
+}
+
+.manager-interface .container h1 {
+	font-size: 2.5rem;
+}
+
+.entries {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.entries label {
+	font-size: 1rem;
+	padding: 1px;
+}
+
+.entries input {
+	width: 40%;
+	font-size: 1rem;
+	padding: 0.25rem;
+	border-radius: 0.2rem;
+	outline: none;
+	display: block;
+}
+
+.entries p {
+	padding-top: 0.4rem;
+	color: red;
+}
+
+.buttons {
+	display: flex;
+	gap: 1rem;
+}
+
+.buttons button {
+	font-size: 1rem;
+	padding: 0.4rem;
+	background: #007bff;
+	color: #fff;
+	border: none;
+	border-radius: 0.2rem;
+	cursor: pointer;
+}
+
+/* --- USERS INTERFACE --- */
+.users-interface {
+	padding: 4rem 4rem 6rem;
+}
+
+.users-interface h2 {
+	text-align: center;
+	font-size: 2rem;
+	padding: 1.6rem;
+}
+
+.users-interface .indicators {
+	display: flex;
+	justify-content: space-around;
+	width: 100%;
+}
+
+.users-interface .indicators li {
+	list-style: none;
+	text-align: center;
+	font-weight: 600;
+	padding-bottom: 0.4rem;
+}
+
+#users ul {
+	display: grid;
+	grid-template-columns: repeat(4, 25%);
+	width: 100%;
+}
+
+#users ul.user li {
+	list-style: none;
+	border: 1px solid black;
+	text-align: center;
+	background: rgba(177, 177, 177, 0.49);
+}
+
+#users ul.indicators li {
+	list-style: none;
+	text-align: center;
+	font-weight: 600;
+	padding-bottom: 0.4rem;
+}
+
+/* --- POPUPS --- */
+#addPopup,
+#removePopup,
+#updatePopup {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	display: block;
+	backdrop-filter: blur(4px);
+	z-index: 1;
+}
+
+#addPopup .container,
+#removePopup .container,
+#updatePopup .container {
+	width: min(50%, 35rem);
+	background: #fff;
+	position: fixed;
+	top: 50%;
+	right: 50%;
+	transform: translate(50%, -50%);
+	padding: 2rem;
+	border: 2px solid #020202;
+	border-radius: 2rem;
+}
+
+/* Títulos dos popups */
+#addPopup h2,
+#removePopup h2,
+#updatePopup h2 {
+	text-align: center;
+	margin-bottom: 0.5rem;
+}
+
+/* Formulário ADD */
+#addPopup #myForm {
+	display: grid;
+	grid-template-columns: 50% 50%;
+	gap: 0.9rem 1.5rem;
+	width: calc(100% - 1.5rem);
+	margin-top: 0.5rem;
+}
+
+#addPopup #myForm label,
+#addPopup #myForm input {
+	font-size: 1rem;
+}
+
+#addPopup #myForm input {
+	width: 100%;
+	padding: 0.2rem;
+	border-radius: 0.4rem;
+	outline: none;
+	display: block;
+}
+
+#addPopup #myForm p,
+#errorMessageName,
+#errorMessage-email,
+#errorMessage-phone {
+	padding-top: 0.4rem;
+	color: red;
+}
+
+#addPopup #myForm button {
+	grid-column: span 2;
+	font-size: 1rem;
+	padding: 0.5rem;
+	width: 100%;
+	border-radius: 1rem;
+	background: #007bff;
+	color: #fff;
+	border: none;
+	cursor: pointer;
+}
+
+/* Botões Remove */
+#removePopup .buttons {
+	display: grid;
+	grid-template-columns: 50% 50%;
+	gap: 1rem;
+	width: calc(100% - 1rem);
+	margin-top: 1rem;
+}
+
+#removePopup .buttons button {
+	font-size: 1rem;
+	padding: 0.5rem;
+	border-radius: 1rem;
+	border: none;
+	color: #fff;
+	cursor: pointer;
+}
+
+#removePopup #remove-yes {
+	background: green;
+}
+
+#removePopup #remove-no {
+	background: red;
+}
+
+/* Botão Fechar */
+.closeButton {
+	position: fixed;
+	top: 0.5rem;
+	right: 0.8rem;
+	padding: 0.5rem;
+	border-radius: 50%;
+	border: none;
+	background: none;
+	cursor: pointer;
+	font-size: 1.2rem;
+	font-weight: 600;
+}
+
+/* Formulário Update */
+#updatePopup .container h2 {
+	margin-bottom: 1rem;
+}
+
+#updatePopup #updateForm {
+	display: grid;
+	grid-template-columns: 50% 50%;
+	grid-template-rows: repeat(3, 3fr);
+	gap: 0.5rem 1.25rem;
+	width: calc(100% - 1.25rem);
+	margin-top: 0.5rem;
+}
+
+#updatePopup #updateForm label,
+#updatePopup #updateForm input {
+	font-size: 1rem;
+}
+
+#updatePopup #updateForm input {
+	width: 100%;
+	padding: 0.2rem;
+	border-radius: 0.4rem;
+	outline: none;
+	display: block;
+}
+
+#updatePopup #updateForm button {
+	grid-column: span 2;
+	font-size: 1rem;
+	padding: 0.5rem 2rem;
+	margin-top: 1rem;
+	border-radius: 1rem;
+	background: #007bff;
+	color: #fff;
+	border: none;
+	cursor: pointer;
+	justify-self: center;
+}
